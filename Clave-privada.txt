@@ -1,0 +1,14 @@
+UNA NAVIDAD PARA DOS
+Guarda este archivo en privado. No lo subas al repositorio.
+
+Clave para abrir el regalo
+rCV1lZZZJ8lJoHfgs_VoGg
+
+Para que la sorpresa se abra sin escribir la clave
+Copia la dirección HTTPS final de tu sitio desde GitHub Pages. Al final de la dirección pega la línea siguiente completa, incluyendo el signo # y sin espacios.
+
+#rCV1lZZZJ8lJoHfgs_VoGg
+
+Envía el enlace completo solamente a los destinatarios. Cualquiera que reciba ese enlace podrá consultar la postal y descargar el certificado. Si el navegador quita la parte final del enlace, los destinatarios pueden pegar la clave en el campo de la portada.
+
+Para publicar, solo sube index.html al repositorio. No agregues otros HTML, ZIP, imágenes, el PDF ni este archivo.
